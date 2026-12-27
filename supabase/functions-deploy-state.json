@@ -1,0 +1,25 @@
+{
+  "projectId": "73921714",
+  "functions": {
+    "api": {
+      "hasChanged": false,
+      "hash": "c332db717772f566af338ba7a82d50108dcf28fc915070d8b9c5fea43e7f0fb3e07787c7ee7b05493938b3c6831d0d85e11d95e1d47491a957d9dcf16da1d3bd"
+    },
+    "auth": {
+      "hasChanged": false,
+      "hash": "4ea1d1fb5344bc18cc7105975449d462abda1ac2318b1d58c9f68cc8b8c69e35e07787c7ee7b05493938b3c6831d0d85e11d95e1d47491a957d9dcf16da1d3bd"
+    },
+    "matches-sync": {
+      "hasChanged": false,
+      "hash": "0a57e0800c9187f130e4ae4bf0a3db24c0420755ea154973dfd494669e28ca0be07787c7ee7b05493938b3c6831d0d85e11d95e1d47491a957d9dcf16da1d3bd"
+    },
+    "tests": {
+      "hasChanged": false,
+      "hash": "5d4d84f1fc83c655c824ab262acebcefe27cdf4bb72130d63d92f4c5438e3f77e07787c7ee7b05493938b3c6831d0d85e11d95e1d47491a957d9dcf16da1d3bd"
+    },
+    "ws": {
+      "hasChanged": false,
+      "hash": "1305c83c626c2d4d079a40e1285c6cb125d5c996b741f848b7c2ee7eff68311de07787c7ee7b05493938b3c6831d0d85e11d95e1d47491a957d9dcf16da1d3bd"
+    }
+  }
+}

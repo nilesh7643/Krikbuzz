@@ -1,0 +1,18 @@
+# Supabase project config for Krikbuzz Live edge functions
+
+project_id = "krikbuzz-live"
+
+[functions.auth]
+verify_jwt = false
+
+[functions.api]
+verify_jwt = false
+
+[functions.ws]
+verify_jwt = false
+
+[functions.tests]
+verify_jwt = false
+
+[functions.matches-sync]
+verify_jwt = false
